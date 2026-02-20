@@ -188,7 +188,8 @@ let mySprite2 = sprites.create(img`
     . . . . . f f f f f f . . . . . 
     . . . . . f f . . f f . . . . . 
     `, SpriteKind.Player)
-mySprite2.setPosition(8, 54)
+music.play(music.createSoundEffect(WaveShape.Sine, 2398, 1, 138, 0, 2542, SoundExpressionEffect.Tremolo, InterpolationCurve.Logarithmic), music.PlaybackMode.UntilDone)
+mySprite2.setPosition(42, 76)
 let mySprite3 = sprites.create(img`
     6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 
     6 6 9 9 9 f 5 5 5 f f 9 9 9 9 6 
@@ -227,7 +228,7 @@ let mySprite4 = sprites.create(img`
     . . . . . f f b b f f . . . . . 
     `, SpriteKind.Player)
 mySprite4.setPosition(82, 105)
-mySprite.sayText("welcome to space")
-mySprite2.sayText("what our house is talking to us")
-mySprite4.sayText("it is real")
-mySprite3.sayText("I am scare I am going to run away from this house")
+mySprite.sayText("welcome to space", 1000, true)
+mySprite2.sayText("what our house is talking to us", 2000, true)
+mySprite4.sayText("it is real", 5000, true)
+mySprite3.sayText("I am scare I am going to run away from this house", 2000, false)
